@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _output
+
+website:
+  title: "Thermodynamique"
+  navbar:
+    background: primary
+    search: true
+    left:
+      - href: index.qmd
+        text: Accueil
+      - text: Présentations
+        menu:
+          - href: lectures/chap1.pdf
+            text: "Chapitre 1: Bases de la Thermodynamique"
+          - href: lectures/chap2.pdf
+            text: "Chapitre 2: Le Gaz Parfait"
+          - href: lectures/chap3.pdf
+            text: "Chapitre 3: Changement de Phase"
+          - href: lectures/chap4.pdf
+            text: "Chapitre 4: Le Premier Principe"
+          - href: lectures/chap5.pdf
+            text: "Chapitre 5: Le Second Principe"
+  page-footer:
+    left: "© 2026 Le Chenadec. Cours de Thermodynamique."
+    right: "[Vincent Le Chenadec's courses](https://vlc1.github.io/courses/)"
+
+execute:
+  freeze: auto
+
+format:
+  html:
+    theme:
+      - cosmo
+      - custom-theme.scss
+    css: styles.css
+    toc: true
+    page-layout: article
+    anchor-sections: true

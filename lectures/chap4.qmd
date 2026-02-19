@@ -1,0 +1,383 @@
+---
+title: "Chapitre 4: Le Premier Principe"
+author: "Cours de Thermodynamique"
+format:
+  beamer:
+    theme: Madrid
+    colortheme: default
+    fonttheme: structurebold
+    aspectratio: 169
+---
+
+## Le Premier Principe
+
+### Conservation de l'Énergie
+
+Le premier principe énonce que **l'énergie ne se crée ni ne se détruit**, elle ne fait que se **transformer**
+
+### Énergie Totale d'un Système
+
+$$E_{\text{total}} = E_{\text{macro}} + E_{\text{ext}} + E_{\text{int}}$$
+
+où :
+- $E_{\text{macro}}$ : énergies macroscopiques (cinétique, potentielle)
+- $E_{\text{ext}}$ : énergies externes (électrique, magnétique)
+- $E_{\text{int}}$ : **énergie interne** (agitation moléculaire)
+
+---
+
+## Énergie Interne
+
+### Définition Rigoureuse
+
+L'**énergie interne** U est une **fonction d'état**
+
+- À chaque état macroscopique correspond **une et une seule** valeur de U
+- Déterminée par les variables d'état T, P, V
+- **La réciproque n'est pas vraie** (attention !)
+
+### Propriétés
+
+- Grandeur **extensive** (proportionnelle à la masse)
+- Indépendante du chemin suivi pour l'atteindre
+- Seule la **variation** compte pour les calculs
+
+### Microscopiquement
+
+U = énergie cinétique + énergies d'interaction des molécules
+
+---
+
+## Énoncé du Premier Principe
+
+### Pour un Système Fermé
+
+Au cours d'une transformation quelconque, la variation d'énergie interne s'écrit :
+
+$$\Delta U = Q + W$$
+
+où :
+- **ΔU** : variation d'énergie interne [J]
+- **Q** : chaleur échangée [J]
+- **W** : travail échangé [J]
+
+### Conventions de Signe
+
+- Q > 0 : système reçoit de la chaleur
+- Q < 0 : système cède de la chaleur
+- W > 0 : système reçoit du travail
+- W < 0 : système cède du travail
+
+---
+
+## Système Isolé
+
+### Définition
+
+Pas d'échange avec l'extérieur :
+- Pas de disparition ou création d'énergie
+- Pas d'échange de matière
+
+### Conséquence
+
+$$E_{\text{isolé}} = \text{constante}$$
+
+### Pour l'Énergie Interne
+
+$$\Delta U_{\text{isolé}} = 0$$
+
+L'énergie interne d'un système isolé est **conservée**
+
+---
+
+## Système Fermé
+
+### Définition
+
+- **Pas d'échange de matière**
+- **Échanges d'énergie possibles** avec l'extérieur
+
+### Bilan Énergétique
+
+$$\Delta E = E_{\text{échangée}}$$
+
+Variation totale d'énergie :
+$$\Delta U = \Delta E_{\text{macro}} + \Delta E_{\text{ext}} + E_{\text{éch}}$$
+
+### Approximation Courante
+
+Si on peut négliger $\Delta E_{\text{macro}}$ et $\Delta E_{\text{ext}}$ devant ΔU :
+
+$$\Delta U = E_{\text{échangée}} = Q + W$$
+
+---
+
+## Transferts Thermiques : la Chaleur Q
+
+### Définition
+
+La **chaleur** Q est l'énergie échangée entre le milieu extérieur et le système en raison de la **différence de température**
+
+### Transfert de Chaleur
+
+Trois modes de transfert :
+1. **Conduction** : à travers un matériau
+2. **Convection** : par mouvement de fluides
+3. **Rayonnement** : par ondes électromagnétiques
+
+### Convention SI
+
+- **Unité** : Joule [J]
+- Q > 0 : système reçoit chaleur (endothermique)
+- Q < 0 : système cède chaleur (exothermique)
+
+---
+
+## Calorimétrie : Méthode des Mélanges
+
+### Principe
+
+Quand deux corps à températures différentes se rencontrent :
+- Échange de chaleur jusqu'à équilibre thermique
+- Pas d'échange avec l'extérieur (calorimètre isolé)
+
+### Conservation d'Énergie
+
+$$Q_{\text{chaud}} + Q_{\text{froid}} = 0$$
+
+$$m_1 c_1 (T_f - T_1) + m_2 c_2 (T_f - T_2) = 0$$
+
+### Détermination
+
+On peut mesurer :
+- Capacités thermiques (c)
+- Chaleurs de réaction
+- Chaleurs latentes
+
+---
+
+## Travail des Forces de Pression
+
+### Travail Élémentaire
+
+Lorsqu'un système change de volume sous l'action des forces de pression :
+
+$$\delta W = -P \, dV$$
+
+où P est la pression **du système**
+
+### Convention Importante
+
+- W > 0 : système reçoit travail (compression)
+- W < 0 : système cède travail (détente)
+- Le signe $-$  vient de la convention
+
+---
+
+## Travail : Évolution entre 2 États
+
+### Travail Total
+
+Pour une transformation d'un état initial à un état final :
+
+$$W = -\int_{V_i}^{V_f} P \, dV$$
+
+### Dépend du Chemin
+
+Le travail W **n'est pas une fonction d'état**
+- Dépend du **processus** suivi
+- Deux chemins différents → travaux différents
+
+### Application : Diagramme P-V
+
+L'aire sous la courbe sur un diagramme P-V = travail
+
+---
+
+## Représentation Graphique : Diagramme de Clapeyron
+
+### Axe des coordonnées
+
+- **Abscisse** : Volume V
+- **Ordonnée** : Pression p
+
+### Signification géométrique
+
+L'aire sous la courbe P(V) = travail |W| fourni ou reçu
+
+### Exemple
+
+- **Détente** (V augmente) : aire sous courbe = W < 0 (cédé)
+- **Compression** (V diminue) : aire sous courbe = W > 0 (reçu)
+
+---
+
+## Enthalpie : Une Nouvelle Fonction d'État
+
+### Définition
+
+$$H = U + PV$$
+
+où :
+- U : énergie interne
+- P : pression
+- V : volume
+
+### Propriétés
+
+- **Fonction d'état** (comme U)
+- Grandeur **extensive**
+- Unité : Joule [J]
+
+### Avantage
+
+Simplification pour transformations à **pression constante**
+
+---
+
+## Variation d'Enthalpie
+
+### De l'équation du Premier Principe
+
+À **pression constante** :
+
+$$dH = dU + P \, dV + V \, dP = dU + P \, dV$$
+
+(car dP = 0 à P constante)
+
+Mais $dU = Q + W = Q - P \, dV$
+
+### Résultat
+
+$$\Delta H = Q_P$$
+
+À pression constante, la chaleur échangée = **variation d'enthalpie**
+
+### Pratique Courante
+
+Beaucoup de réactions chimiques à P = 1 atm
+→ mesure de $\Delta H$ donne directement Q
+
+---
+
+## Application aux Gaz Parfaits
+
+### Propriété Fondamentale du G.P.
+
+L'énergie interne d'un gaz parfait dépend **uniquement** de la **température**
+
+$$U = U(T) \quad \text{pour un GP}$$
+
+### Conséquence
+
+$$dU = n c_V \, dT$$
+
+où $c_V$ est la **capacité thermique molaire à volume constant**
+
+---
+
+## Lois de Joule
+
+### Première Loi de Joule
+
+L'énergie interne d'un gaz parfait ne dépend que de T, pas de P ou V
+
+$$\left(\frac{\partial U}{\partial V}\right)_T = 0$$
+
+### Deuxième Loi de Joule
+
+L'enthalpie d'un gaz parfait ne dépend que de T
+
+$$H = H(T) \quad \text{pour un GP}$$
+
+### Implications
+
+- Pour **isochore** : $Q_V = \Delta U = n c_V \Delta T$
+- Pour **isobare** : $Q_P = \Delta H = n c_P \Delta T$
+
+---
+
+## Relation de Mayer
+
+### Relation Entre Capacités Thermiques
+
+Pour un gaz parfait :
+
+$$c_P - c_V = R$$
+
+où R = 8,314 J/(mol·K)
+
+### Indice Adiabatique (Gamma)
+
+$$\gamma = \frac{c_P}{c_V}$$
+
+### Valeurs Typiques
+
+| Type de gaz | $c_V$ (J/mol·K) | $c_P$ (J/mol·K) | γ |
+|------|---------|---------|------|
+| Monoatomique | 3R/2 | 5R/2 | 5/3 ≈ 1,67 |
+| Diatomique | 5R/2 | 7R/2 | 7/5 = 1,4 |
+| Polyatomique | 3R | 4R | 4/3 ≈ 1,33 |
+
+---
+
+## Transformation Adiabatique Réversible
+
+### Définition
+
+Transformation sans **échange de chaleur** (Q = 0) et **réversible**
+
+### Premier Principe
+
+$$dU = W = -P \, dV$$
+
+### Pour un Gaz Parfait
+
+$$n c_V \, dT = -P \, dV$$
+
+---
+
+## Formule de Laplace
+
+### Équation pour Adiabatique Réversible
+
+Pour un gaz parfait en transformation adiabatique :
+
+$$PV^\gamma = \text{constante}$$
+
+où γ = $c_P/c_V$
+
+### Formes Équivalentes
+
+$$TV^{\gamma-1} = \text{constante}$$
+
+$$T^\gamma P^{1-\gamma} = \text{constante}$$
+
+### Diagramme P-V
+
+Une adiabatique réversible est représentée par une courbe **plus raide** qu'une isotherme
+
+---
+
+## Résumé : Premier Principe
+
+### Équation Fondamentale
+
+$$\Delta U = Q + W$$
+
+### Points Clés
+
+- U est une **fonction d'état**
+- Q et W dépendent du **chemin suivi** (pas des fonctions d'état)
+- À P = cste : $\Delta H = Q$
+- À V = cste : $\Delta U = Q$
+
+### Pour Gaz Parfaits
+
+- U = U(T) uniquement
+- H = H(T) uniquement
+- Relation de Mayer : $c_P - c_V = R$
+- Formule de Laplace : $PV^\gamma = \text{cste}$
+
+---
+

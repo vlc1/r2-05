@@ -1,0 +1,481 @@
+---
+title: "Chapitre 5: Le Second Principe, Entropie & Machines Thermiques"
+author: "Cours de Thermodynamique"
+format:
+  beamer:
+    theme: Madrid
+    colortheme: default
+    fonttheme: structurebold
+    aspectratio: 169
+---
+
+## Le Second Principe
+
+### Limitation du Premier Principe
+
+Le **1er principe** est un **bilan d'énergie**
+- Ne prévoit **en aucun cas le sens** d'une transformation
+- L'énergie peut se convertir de mille façons
+
+### Nécessité d'un Critère
+
+Besoin de préciser le **sens d'évolution spontanée** d'une transformation
+
+### Rôle du 2nd Principe
+
+Le 2nd principe donne **la flèche du temps**
+- Du **passé** vers le **futur**
+- Permet définir principe d'évolution
+- Introduit le concept d'**entropie**
+
+---
+
+## Phénomènes Irréversibles
+
+### Exemple 1 : Détente de Joule-Gay-Lussac
+
+::: columns
+::: {.column width="50%"}
+
+**Dispositif**
+- Récipient C₁ volume V₁
+- Gaz à température T₁
+- Récipient C₂ initialement vide
+
+**Processus**
+Communication via robinet
+Gaz se détend
+Remplit tout le volume
+
+:::
+::: {.column width="50%"}
+
+**Observation**
+- Transformation **irréversible**
+- On **jamais** la transformation inverse
+- Gaz ne revient pas spontanément dans C₁
+
+**Importance**
+Test de la loi de Joule pour vérifier si gaz suit modèle GP
+
+:::
+:::
+
+---
+
+## Phénomènes Irréversibles (suite)
+
+### Exemple 2 : Transfert Thermique
+
+::: columns
+::: {.column width="50%"}
+
+**État Initial**
+- Solide 1 à température T₁
+- Solide 2 à température T₂
+- T₁ < T₂
+- Isolés thermiquement
+
+**Processus**
+Contact thermique établi
+Chaleur s'échange
+
+:::
+::: {.column width="50%"}
+
+**État Final**
+- Les deux à température T_f
+- T₁ < T_f < T₂
+- Équilibre thermique atteint
+
+**Sens Naturel**
+- La chaleur s'écoule du **chaud vers le froid**
+- **Jamais** l'inverse spontanément
+- Phénomène **irréversible**
+
+:::
+:::
+
+---
+
+## Irréversibilité et Flèche du Temps
+
+### Observation Générale
+
+De nombreux phénomènes sont **irréversibles** :
+- Mélange de gaz
+- Dissipation d'énergie mécanique
+- Réactions chimiques
+- Transfert thermique
+
+### Commune Dénominateur
+
+Tous ces phénomènes :
+- Se produisent **spontanément** dans un sens
+- Ne se produisent **jamais** dans l'autre sens
+- Créent une **asymétrie temporelle**
+
+### Flèche du Temps
+
+Cette asymétrie définit la **direction du temps** : passé → présent → futur
+
+---
+
+## Concept d'Entropie
+
+### Définition Thermodynamique
+
+L'**entropie** S est une fonction d'état qui mesure :
+- Le **désordre** d'un système
+- L'**irréversibilité** des transformations
+- La **dégradation** de l'énergie
+
+### Propriétés
+
+- **Fonction d'état** : dépend de P, V, T
+- **Grandeur extensive** : S ∝ quantité matière
+- **Unité SI** : J/K (Joule par Kelvin)
+
+### Historique
+
+Introduite par **Rudolf Clausius** en 1850
+
+---
+
+## Variation d'Entropie
+
+### Transformation Réversible
+
+Pour une transformation **réversible**, la variation d'entropie est :
+
+$$dS_{\text{rev}} = \frac{dQ_{\text{rev}}}{T}$$
+
+où T est la température absolue pendant l'échange
+
+### Transformation Irréversible
+
+Pour une transformation **irréversible**, il y a **création d'entropie** :
+
+$$dS_{\text{irr}} = \frac{dQ_{\text{irr}}}{T} + dS_{\text{créée}}$$
+
+où $dS_{\text{créée}} > 0$
+
+---
+
+## Inégalité de Clausius
+
+### Énoncé Du Second Principe
+
+Pour toute transformation d'un système fermé :
+
+$$dS \geq \frac{dQ}{T}$$
+
+où l'égalité s'applique aux transformations **réversibles**
+
+### Forme Intégrale
+
+$$\Delta S \geq \int \frac{dQ}{T}$$
+
+### Interprétation
+
+- Transformation réversible : ΔS = Q/T
+- Transformation irréversible : ΔS > Q/T
+- L'entropie **croît toujours**
+
+---
+
+## Entropie d'un Système Isolé
+
+### Pour un Système Isolé
+
+Pas d'échange de chaleur : Q = 0
+
+$$\Delta S_{\text{isolé}} \geq 0$$
+
+### Énoncé Fondamental
+
+L'entropie d'un système isolé **croît toujours** ou reste **constante**
+
+$$\Delta S_{\text{isolé}} > 0 \quad \text{(irréversible)}$$
+$$\Delta S_{\text{isolé}} = 0 \quad \text{(réversible)}$$
+
+### Conséquence
+
+L'univers entier (système isolé) tend vers l'**équilibre thermique** : entropie maximale
+
+---
+
+## Thermostats (Sources de Chaleur)
+
+### Définition
+
+Un **thermostat** est un système qui peut **échanger de la chaleur** tout en conservant une **température constante**
+
+### Caractéristiques
+
+- Capacité thermique **immense**
+- Temperat. invariante même avec échange
+- Exemple : océan, atmosphère
+
+### Variation d'Entropie du Thermostat
+
+Pour un thermostat à température T qui reçoit chaleur Q :
+
+$$\Delta S_{\text{thermostat}} = -\frac{Q}{T}$$
+
+(négatif car Q sort du thermostat)
+
+---
+
+## Machines Thermiques : Définition
+
+### Qu'est-ce qu'une Machine Thermique ?
+
+Système qui opère en **cycles successifs** transformant :
+- **Chaleur** en **travail** (moteur)
+- **Travail** en **chaleur** (pompe à chaleur, climatiseur)
+
+### Variables Caractéristiques
+
+- $Q_c$ : chaleur captée à la source chaude
+- $Q_f$ : chaleur cédée à la source froide
+- W = |$Q_c$| - |$Q_f$| : travail net produit
+
+---
+
+## Machines Thermiques : Classification
+
+### Machines Monothermes
+
+- **Une seule source** de chaleur
+- Interaction aussi avec l'**extérieur** (pour travail)
+- Exemple : résistance électrique
+
+### Machines Dithermes
+
+- **Deux sources** de chaleur
+- Source **chaude** (température T_c)
+- Source **froide** (température T_f)
+- Plus courantes : moteurs, réfrigérateurs
+
+### Cycles
+
+- **Moteur** : W > 0 (produit du travail)
+- **Récepteur** : W < 0 (reçoit du travail)
+
+---
+
+## Énoncé de Kelvin (Machines Monothermes)
+
+### Impossible de Transformer Entièrement la Chaleur en Travail
+
+Il est **impossible** de construire une machine qui opère en cycle et transforme **entièrement en travail** la chaleur fournie par une **seule source thermique**
+
+### Implication
+
+Avec une seule source (monotherme) :
+- Impossible d'avoir Q = W
+- Il y a toujours dégradation d'énergie
+- Conversion partielle seulement
+
+### Conséquence
+
+**Tout moteur réel** doit avoir au moins **deux sources** thermiques
+
+---
+
+## Machines Dithermes : Moteur
+
+### Cycle Moteur
+
+::: columns
+::: {.column width="50%"}
+
+**Processus**
+1. Absorbe Q_c de source chaude
+2. Cède Q_f à source froide
+3. Produit travail : W = Q_c - Q_f
+
+**Convention**
+- $Q_c > 0$ : reçue
+- $Q_f > 0$ : cédée
+- W > 0 : produit
+
+:::
+::: {.column width="50%"}
+
+**Rendement**
+
+$$\eta = \frac{W}{Q_c} = 1 - \frac{Q_f}{Q_c}$$
+
+**Premier Principe**
+$$W = Q_c - Q_f$$
+
+**Réalité**
+Toujours η < 1 car Q_f > 0
+
+:::
+:::
+
+---
+
+## Machines Dithermes : Récepteur
+
+### Cycle Récepteur (Pompe à Chaleur)
+
+::: columns
+::: {.column width="50%"}
+
+**Processus**
+1. Reçoit travail W du milieu
+2. Absorbe Q_f de source froide
+3. Cède Q_c à source chaude
+
+**Convention**
+- W > 0 : reçu
+- $Q_f$ : absorbée source froide
+- $Q_c$ : cédée source chaude
+
+:::
+::: {.column width="50%"}
+
+**Coefficient Performance (COP)**
+
+$$COP = \frac{Q_c}{W}$$
+
+**Premier Principe**
+$$Q_c = Q_f + W$$
+
+**Utilité**
+Pompe à chaleur : transfère chaleur source froide → source chaude
+
+:::
+:::
+
+---
+
+## Cycle de Carnot (1824)
+
+### Moteur Idéal de Sadi Carnot
+
+Le cycle de Carnot est composé de **4 transformations réversibles** :
+
+1. **Détente isotherme** à T_c (reçoit Q_c)
+2. **Expansion adiabatique** (température baisse T_c → T_f)
+3. **Compression isotherme** à T_f (cède Q_f)
+4. **Compression adiabatique** (température augmente T_f → T_c)
+
+### Propriété Unique
+
+C'est le **seul cycle réversible** fonctionnant entre deux sources à T_c et T_f
+
+---
+
+## Rendement du Cycle de Carnot
+
+### Formule Célèbre
+
+Le rendement du cycle de Carnot est :
+
+$$\eta_{\text{Carnot}} = 1 - \frac{T_f}{T_c}$$
+
+où T_c et T_f sont les **températures absolues**
+
+### Points Importants
+
+- Ne dépend que des **températures** des sources
+- **Maximum possible** entre deux sources
+- **Indépendant du fluide de travail**
+
+### Cas Limites
+
+- Si T_f = 0 : η = 1 (impossible à réaliser)
+- Si T_f = T_c : η = 0 (pas de travail possible)
+- T_f < T_c : 0 < η < 1
+
+---
+
+## Théorème de Carnot
+
+### Énoncé
+
+Toute machine ditherme réversible fonctionnant entre deux source de chaleur aux températures T_c et T_f a le **même rendement** que le cycle de Carnot
+
+$$\eta_{\text{réversible}} = \eta_{\text{Carnot}} = 1 - \frac{T_f}{T_c}$$
+
+### Conséquence
+
+Toute machine irréversible a un rendement **inférieur** :
+
+$$\eta_{\text{irréversible}} < \eta_{\text{Carnot}}$$
+
+### Importance Pratique
+
+Le cycle de Carnot établit la **limite supérieure** du rendement
+
+---
+
+## Application aux Gaz Parfaits
+
+### Variation d'Entropie
+
+Pour un gaz parfait :
+
+$$dS = n c_V \frac{dT}{T} + nR \frac{dV}{V}$$
+
+### Cas Particuliers
+
+**Isotherme** (T = cste) :
+$$\Delta S = nR \ln\frac{V_f}{V_i}$$
+
+**Adiabatique réversible** :
+$$\Delta S = 0$$
+
+**Isobare** (P = cste) :
+$$\Delta S = n c_P \ln\frac{T_f}{T_i}$$
+
+---
+
+## Résumé : Second Principe
+
+### Concepts Clés
+
+- **Entropie** : mesure du désordre et de l'irréversibilité
+- **Loi de Clausius** : ΔS ≥ dQ/T
+- **Flèche du temps** : entropie de l'univers croît
+
+### Machines Thermiques
+
+- **Moteur** : transforme chaleur en travail
+- **Récepteur** : transfert chaleur source froide → chaude
+- **Rendement Carnot** : $\eta = 1 - T_f/T_c$
+
+### Conséquences
+
+- Pas de moteur 100% efficace
+- Tous les processus réels sont irréversibles
+- L'univers tend vers l'équilibre (entropie max)
+
+---
+
+## Exemples d'Applications
+
+### Moteurs Thermiques Réels
+
+- Moteur à essence : ≈ 30% rendement
+- Moteur Diesel : ≈ 40% rendement
+- Centrale électrique : ≈ 35% rendement
+
+### Pompes à Chaleur
+
+- Chauffage maison (COP ≈ 3-4)
+- Climatisation (même principe)
+- Chauffage de l'eau
+
+### Interprétation
+
+Cycle de Carnot établit limite théorique
+Machines réelles toujours moins efficaces
+
+---
+

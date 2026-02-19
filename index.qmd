@@ -1,0 +1,44 @@
+---
+title: "Cours de Thermodynamique"
+title-block-banner: images/thermodynamique.png
+---
+
+## Vue d'Ensemble du Cours
+
+Ce cours couvre les principes fondamentaux de la thermodynamique, depuis les concepts de base jusqu'aux applications avancées. Les étudiants apprendront les lois de la thermodynamique, les propriétés des substances, et les applications aux machines thermiques.
+
+## Informations sur le Cours
+
+- **Enseignant:** [Vincent Le Chenadec](https://vlc1.github.io/)
+- **Année universitaire:** 2025-2026
+- **Prérequis:** Mathématiques de base, Physique générale
+
+## Sujets Abordés
+
+- Concepts fondamentaux et variables d'état
+- Propriétés des gaz parfaits et théorie cinétique
+- Changements de phase et diagrammes thermodynamiques
+- Premier principe de la thermodynamique
+- Second principe, entropie et machines thermiques
+- Applications pratiques aux systèmes énergétiques
+
+## Chapitres du Cours
+
+- [📊 Chapitre 1: Bases de la Thermodynamique](lectures/chap1.pdf) 
+  - Les concepts fondamentaux, unités, pression, température et histoire des machines thermiques
+
+- [⚛️ Chapitre 2: Le Gaz Parfait - La Théorie Cinétique](lectures/chap2.pdf)
+  - Propriétés macroscopiques et microscopiques des gaz, lois expérimentales, théorie cinétique
+
+- [🔄 Chapitre 3: Changement de Phase](lectures/chap3.pdf)
+  - Les transitions de phase, diagrammes des phases et propriétés critiques
+
+- [⚡ Chapitre 4: Le Premier Principe](lectures/chap4.pdf)
+  - Conservation de l'énergie, énergie interne, chaleur, travail et enthalpie
+
+- [🌡️ Chapitre 5: Le Second Principe, Entropie & Machines Thermiques](lectures/chap5.pdf)
+  - Irréversibilité, entropie, cycle de Carnot et applications des machines thermiques
+
+## Commencer
+
+Naviguez à travers les supports de cours en utilisant le menu ci-dessus. Toutes les présentations sont disponibles au format PDF (Beamer/LaTeX) et peuvent être téléchargées pour consultation hors ligne.

@@ -1,0 +1,14 @@
+# Quarto output and cache
+_output/
+_freeze/
+.quarto/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# OS
+.DS_Store

@@ -1,0 +1,310 @@
+---
+title: "Chapitre 3: Changement de Phase"
+author: "Cours de Thermodynamique"
+format:
+  beamer:
+    theme: Madrid
+    colortheme: default
+    fonttheme: structurebold
+    aspectratio: 169
+---
+
+## Corps Purs et Phases
+
+### Définitions
+
+**Corps Pur**
+- Constitué d'une seule espèce chimique
+- Sinon on parle de mélange
+
+### Les Trois États de la Matière
+
+::: columns
+::: {.column width="33%"}
+
+**Solide**
+- Atomes régulièrement disposés
+- Réseau cristallin
+- Vibrent autour d'une position fixe
+
+:::
+::: {.column width="33%"}
+
+**Liquide**
+- État intermédiaire
+- Forces suffisantes pour cohésion
+- Déplacement relatif possible
+
+:::
+::: {.column width="33%"}
+
+**Gaz**
+- Forces très faibles
+- Molécules libres de se déplacer
+- Pas de cohésion
+
+:::
+:::
+
+---
+
+## Transitions de Phase
+
+### Changements de Phase Possibles
+
+Un corps pur peut subir des **changements de phase** qui dépendent des :
+- **Conditions extérieures**
+- **Pression** et **Température**
+
+### Échanges d'Énergie
+- Les transitions impliquent toujours des **échanges d'énergie**
+- Absorption ou libération de chaleur
+
+### Dépendance des Conditions
+- Même corps → phases différentes selon P et T
+- Exemple : l'eau peut être solide, liquide ou gaz
+
+---
+
+## Diagramme des Phases : Vue 3D
+
+### Représentation Tridimensionnelle
+
+Les différentes phases n'existent que pour certaines valeurs de :
+- **Pression (P)**
+- **Température (T)**
+- **Volume (V)**
+
+### Surface d'État
+Les états d'équilibre d'une substance pure se caractérisent par une relation entre :
+$$V = f(T, P)$$
+
+---
+
+## Régions et Zones d'Équilibre
+
+### Régions des phases
+- **Région solide** : conditions spécifiques
+- **Région liquide** : conditions spécifiques
+- **Région gazeuse** : conditions spécifiques
+
+### Régions biphasées
+Zones où **coexistent deux phases en équilibre**:
+- **Solide-Gaz** (sublimation)
+- **Solide-Liquide** (fusion)
+- **Liquide-Gaz** (vaporisation)
+
+### Séparation
+Lignes grasses séparent les régions et dessinent les **limites des surfaces**
+
+---
+
+## Projections du Diagramme 3D
+
+### Projection P-T
+
+Les régions biphasées se projettent selon les courbes :
+- **JC** : Vaporisation (Liquide-Gaz)
+- **JF** : Fusion (Solide-Liquide)
+- **PJ** : Sublimation (Solide-Gaz)
+
+**Limitation** : Pas d'information sur le volume
+
+### Projection P-V
+
+Toutes les surfaces projetées selon des **aires planes**
+
+**Avantage** : Information complète du volume
+
+---
+
+## Le Point Triple
+
+### Définition
+Point **J** situé à l'intersection de :
+- Régions triphasées
+- Les trois courbes d'équilibre
+
+### Conditions au Point Triple
+- **Les trois phases coexistent**
+- Équilibre parfait entre solide, liquide et gaz
+- **Point triple de l'eau :** 273,16 K (référence SI)
+
+### Importance
+Point de référence unique et reproductible
+- Permet la définition de l'échelle Kelvin
+
+---
+
+## Diagramme P-T : Courbes d'Équilibre
+
+### Courbe de Fusion (J à point 3)
+- **Pente ordinairement positive**
+- Exception notable : **L'eau** (pente négative)
+
+### Courbe de Sublimation (J à point 1)
+- Pressions de vapeur saturante du solide
+- Transition directe solide → gaz
+
+### Courbe de Vaporisation (J à C)
+- Pressions de vapeur saturante du liquide
+- Transition liquide → gaz
+
+---
+
+## Point Critique et Fluide Supercritique
+
+### Point Critique (C)
+**Définition** : Pression et température maximales compatibles avec la coexistence des phases gazeuse et liquide
+
+### Au-delà du Point Critique
+```
+T > T_C  et  P > P_C
+        ↓
+Impossible de différencier clairement
+    liquide ↔ gaz
+```
+
+### Région Supercritique
+- **Fluide supercritique** : régions au-dessus et à droite de C
+- S'étend indéfiniment
+- Les pointillés ne représentent PAS des transitions de phase
+
+---
+
+## Régions Liquide et Gaz
+
+### Région Liquide
+- Située **au-dessus** de la courbe de vaporisation
+- Un liquide peut toujours être vaporisé
+- En réduisant la pression à T constante
+
+### Région Gazeuse
+- Située **à droite** des courbes de sublimation et vaporisation
+- Un gaz peut toujours être condensé
+- En réduisant la température à P constante
+
+---
+
+## L'Eau : Cas Particulier
+
+### Courbe de Fusion Particulière
+- **Pente NÉGATIVE** (exception !)
+- L'eau se **dilate en se solidifiant** ❄️
+
+### Conséquences
+- Glace moins dense que l'eau liquide
+- Glace flotte sur l'eau
+- Dilatation peut casser les tuyaux en hiver
+
+---
+
+## Équilibre Eau-Air : Extension
+
+### Situation Réelle
+L'eau en contact avec l'air
+- **Plus d'un corps pur !** C'est un mélange
+
+### À l'Équilibre
+Échanges continuels de molécules :
+- De l'air se dissout (négligeable)
+- De l'eau s'évapore
+
+### Gaz au-dessus de l'Eau
+```
+Mélange de gaz contenant :
+- Vapeur d'eau (pression partielle P_{H₂O,vap.sat.})
+- Air sec
+```
+
+---
+
+## Diagramme de Clapeyron (P-V)
+
+### Courbe de Saturation
+
+::: columns
+::: {.column width="50%"}
+
+**Branche AC** (gauche)
+- Liquide saturé
+- Volume faible
+
+**Branche CB** (droite)
+- Vapeur saturée
+- Volume important
+
+**Point C**
+- Point critique
+
+:::
+::: {.column width="50%"}
+
+**Région sous la courbe**
+- Zone biphasée
+- Coexistence liquide + vapeur
+- À l'équilibre
+
+:::
+:::
+
+---
+
+## Isothermes Clapeyron
+
+### Isothermes Critiques et Sous-critiques
+
+**Isotherme critique** (à T = T_C)
+- Passe par point critique C
+- Deux domaines :
+  - **Au-dessus** : isothermes hypercritiques (T > T_C)
+  - **En dessous** : isothermes sous-critiques (T < T_C)
+
+### Isothermes Hypercritiques
+- Aucun changement de phase
+- Transition continue
+
+### Isothermes Sous-critiques
+- Palier horizontal traverse région biphasée
+- Pression déterminée à T donnée
+
+---
+
+## Courbes de Bulle et de Rosée
+
+### Courbe de Bulle (d'ébullition)
+- **Branche inférieure** (AC)
+- Apparition de la **première bulle de vapeur**
+- Liquide en détente à T constante
+
+### Courbe de Rosée
+- **Branche supérieure** (CB)
+- Apparition de la **première goutte de liquide**
+- Gaz en compression
+
+### Courbe de Saturation
+- **Réunion des deux courbes**
+- Limite de la région biphasée
+
+---
+
+## Palier de Liquéfaction/Vaporisation
+
+### Caractéristique des Isothermes Sous-critiques
+
+**Discontinuités de pente**
+- Correspondent aux changements d'état
+- Non-équivalence des phases
+
+### Palier Central
+- Traverse la région biphasée
+- **Horizontal** : P constante à T donnée
+- Appelé **palier de liquéfaction** ou **palier de vaporisation**
+
+### Pression de Vapeur Saturante
+$$P = P_{sat}(T)$$
+
+À température donnée, une seule pression possible pour l'équilibre liquide-gaz
+
+---
+
